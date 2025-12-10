@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Club</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0a2e1a, #1a4d2e, #2e8b57); /* Luxurious green gradient */
+            color: #fff;
+            overflow-x: hidden;
+            perspective: 1000px; /* For 3D effects */
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            transform-style: preserve-3d;
+        }
+        .logo {
+            margin-bottom: 50px;
+            transform: rotateX(10deg) rotateY(-10deg);
+            animation: float 3s ease-in-out infinite;
+        }
+        .circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ffd700, #ffed4e, #ffd700); /* Golden gradient */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.8), inset 0 0 30px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+        .x {
+            font-size: 120px;
+            font-weight: bold;
+            color: #000;
+            text-shadow: 2px 2px 4px rgba(255, 215, 0, 0.5);
+        }
+        .club {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            font-weight: bold;
+            color: #ffd700;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+        }
+        .services {
+            margin: 50px 0;
+            transform: rotateX(-5deg);
+        }
+        .services h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .service-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .service {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+            transform: translateZ(20px);
+            transition: transform 0.3s;
+        }
+        .service:hover {
+            transform: translateZ(40px) scale(1.05);
+        }
+        .service h3 {
+            font-size: 18px;
+            margin: 0;
+            color: #ffd700;
+        }
+        .instagram {
+            margin-top: 50px;
+            transform: rotateX(5deg);
+        }
+        .instagram a {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s;
+        }
+        .instagram a:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+        @keyframes float {
+            0%, 100% { transform: rotateX(10deg) rotateY(-10deg) translateY(0px); }
+            50% { transform: rotateX(10deg) rotateY(-10deg) translateY(-10px); }
+        }
+        /* Futuristic crypto elements */
+        .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #ffd700;
+            border-radius: 50%;
+            animation: drift 10s linear infinite;
+        }
+        .particle:nth-child(odd) {
+            animation-duration: 15s;
+        }
+        @keyframes drift {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="particles">
+        <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
+        <div class="particle" style="left: 20%; animation-delay: 1s;"></div>
+        <div class="particle" style="left: 30%; animation-delay: 2s;"></div>
+        <div class="particle" style="left: 40%; animation-delay: 3s;"></div>
+        <div class="particle" style="left: 50%; animation-delay: 4s;"></div>
+        <div class="particle" style="left: 60%; animation-delay: 5s;"></div>
+        <div class="particle" style="left: 70%; animation-delay: 6s;"></div>
+        <div class="particle" style="left: 80%; animation-delay: 7s;"></div>
+        <div class="particle" style="left: 90%; animation-delay: 8s;"></div>
+    </div>
+    <div class="container">
+        <div class="logo">
+            <div class="circle">
+                <div class="x">X</div>
+            </div>
+            <div class="club">CLUB</div>
+        </div>
+        <div class="services">
+            <h2>Our Services</h2>
+            <div class="service-list">
+                <div class="service">
+                    <h3>Custom Websites</h3>
+                </div>
+                <div class="service">
+                    <h3>Custom IG Posts</h3>
+                </div>
+                <div class="service">
+                    <h3>Promotion</h3>
+                </div>
+                <div class="service">
+                    <h3>Trade Signals</h3>
+                </div>
+            </div>
+        </div>
+        <div class="instagram">
+            <a href="https://instagram.com/X.club2025" target="_blank">@X.club2025</a>
+        </div>
+    </div>
+</body>
+</html>
